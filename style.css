@@ -1,0 +1,35 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main {
+    flex: 1;
+}
+.hero-section {
+    background: linear-gradient(rgba(0, 56, 118, 0.8), rgba(0, 56, 118, 0.8)), url('https://images.unsplash.com/photo-1582841400263-8f0a09e05fba?auto=format&fit=crop&w=1920&q=80') center/cover;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+.stat-card {
+    transition: transform 0.3s;
+    border-left: 5px solid #0d6efd;
+}
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.section-title {
+    border-bottom: 3px solid #0d6efd;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 30px;
+}
+footer {
+    background-color: #002147;
+    color: #fff;
+    margin-top: auto;
+}
